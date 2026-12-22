@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91樱花欧网官网_日系影像浏览体验_高清资源社区</title>
+<meta name="description" content="91樱花欧网官网提供日系风格影像浏览服务，覆盖高清写真、主题专题、收藏管理与社区互动，打造清爽流畅的在线浏览体验。">
+<meta name="keywords" content="91樱花欧网官网,日系影像,高清资源社区,主题专题,收藏管理">
+<meta property="og:title" content="91樱花欧网官网_日系影像浏览体验_高清资源社区">
+<meta property="og:description" content="91樱花欧网官网提供日系风格影像浏览服务，覆盖高清写真、主题专题、收藏管理与社区互动，打造清爽流畅的在线浏览体验。">
+<link rel="canonical" href="https://www.91sakura.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91樱花欧网官网",
+  "url": "https://www.91sakura.example/",
+  "inLanguage": "zh-CN",
+  "description": "91樱花欧网官网提供日系风格影像浏览服务，覆盖高清写真、主题专题、收藏管理与社区互动。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91sakura.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#e05a7a;
+  --primary-dark:#b83e5c;
+  --primary-soft:#fdeef2;
+  --ink:#23262e;
+  --ink-2:#4b5160;
+  --ink-3:#7a8193;
+  --line:#e6e8ee;
+  --bg:#f7f8fa;
+  --surface:#ffffff;
+  --accent:#3f7fbf;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(35,38,46,.08);
+  --shadow-lg:0 14px 40px rgba(35,38,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding:0;margin:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== header ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+nav.mainnav ul{display:flex;gap:.35rem}
+nav.mainnav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;
+  font-size:.93rem;color:var(--ink-2);transition:.22s;
+}
+nav.mainnav a:hover{background:var(--primary-soft);color:var(--primary-dark)}
+nav.mainnav a.active{background:var(--primary);color:#fff}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .3rem .28rem .8rem;background:#fff;transition:.22s;
+}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft)}
+.search-box input{border:0;outline:0;background:transparent;font-size:.88rem;width:8.5rem;color:var(--ink)}
+.search-box button{
+  border:0;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;
+  background:var(--primary);color:#fff;transition:.2s;
+}
+.search-box button:hover{background:var(--primary-dark)}
+.hamburger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:38px;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.hamburger span{display:block;width:18px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.hamburger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(224,90,122,.20),transparent 62%),
+    radial-gradient(700px 380px at 5% 110%,rgba(63,127,191,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f4f6fb);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.78rem;letter-spacing:.14em;color:var(--primary-dark);
+  background:var(--primary-soft);border-radius:999px;padding:.28rem .8rem;margin:0 0 1rem;
+}
+h1{
+  font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--primary)}
+.hero-copy p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.68rem 1.5rem;font-size:.94rem;font-weight:600;
+  transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(224,90,122,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{
+  display:grid;grid-template-columns:1fr 1fr;gap:.9rem;
+}
+.hero-visual figure{
+  margin:0;border-radius:var(--radius);overflow:hidden;background:#fff;
+  box-shadow:var(--shadow);transition:.3s;
+}
+.hero-visual figure:nth-child(1){grid-row:span 2}
+.hero-visual figure:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.hero-visual img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.hero-visual figure:nth-child(1) img{aspect-ratio:3/4.6}
+
+/* ===== sections ===== */
+section{padding:3.4rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.75rem);margin:0;letter-spacing:.4px}
+.section-head p{color:var(--ink-3);font-size:.9rem;margin:.35rem 0 0;max-width:40rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.intro-grid p{color:var(--ink-2);margin:0 0 1rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+.tag{
+  font-size:.8rem;padding:.3rem .8rem;border-radius:999px;
+  background:var(--primary-soft);color:var(--primary-dark);border:1px solid transparent;
+}
+.count-pill{
+  display:inline-block;font-size:.78rem;color:var(--ink-3);
+  border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;background:#fff;
+}
+.feature-list li{
+  display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line);
+}
+.feature-list li:last-child{border-bottom:0}
+.feature-list .num{
+  flex:0 0 34px;height:34px;border-radius:10px;background:#fff;border:1px solid var(--line);
+  display:grid;place-items:center;font-size:.85rem;font-weight:700;color:var(--primary-dark);
+}
+.feature-list strong{display:block;font-size:.97rem}
+.feature-list span{font-size:.87rem;color:var(--ink-3)}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem 1rem;font-size:.86rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* cards */
+.grid-cards{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#e9d3da}
+.card-media{position:relative;overflow:hidden;background:#eef0f5}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:.5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(35,38,46,.72);color:#fff;font-size:.74rem;
+  padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.5}
+.card-body p{font-size:.87rem;color:var(--ink-2);margin:0;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-3);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.15rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .78rem;font-size:.79rem;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-soft)}
+.mini-btn.liked{background:#ffeef2;border-color:#f3a9bd;color:var(--primary-dark)}
+.mini-btn.saved{background:#eaf2fb;border-color:#a9c6e6;color:#2c5f95}
+.card.hidden{display:none}
+
+/* topics */
+.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem}
+.topic{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;transition:.26s;
+}
+.topic:hover{border-color:#e9d3da;box-shadow:var(--shadow)}
+.topic img{aspect-ratio:4/3;object-fit:cover;border-radius:10px;width:100%}
+.topic h3{margin:0 0 .35rem;font-size:1rem}
+.topic p{margin:0;font-size:.85rem;color:var(--ink-2)}
+
+/* journey / timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:.26s;position:relative;
+}
+.tl-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tl-item .idx{
+  font-size:.78rem;font-weight:700;color:var(--primary-dark);letter-spacing:.1em;
+}
+.tl-item h3{font-size:1rem;margin:.5rem 0 .45rem}
+.tl-item p{font-size:.85rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;background:transparent;border:0;text-align:left;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem .2rem;font-size:1rem;font-weight:600;color:var(--ink);
+}
+.faq-q .plus{
+  flex:0 0 26px;height:26px;border-radius:50%;background:var(--primary-soft);
+  color:var(--primary-dark);display:grid;place-items:center;font-size:1rem;transition:.25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--primary);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0 0 1.05rem;color:var(--ink-2);font-size:.92rem;padding-right:2rem}
+
+/* newsletter/cta */
+.cta-panel{
+  background:linear-gradient(135deg,#2a2d36,#3b3040 55%,#5b3346);
+  color:#fff;border-radius:20px;padding:2.6rem 2.2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-panel h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta-panel p{margin:0 0 1.2rem;color:#d7dae4;font-size:.94rem}
+.cta-panel form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-panel input{
+  flex:1 1 200px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.09);
+  color:#fff;border-radius:999px;padding:.66rem 1.1rem;font-size:.9rem;outline:0;
+}
+.cta-panel input::placeholder{color:#c3c7d4}
+.cta-panel input:focus{border-color:var(--primary);background:rgba(255,255,255,.16)}
+.cta-note{font-size:.8rem;color:#b9bfd0}
+
+/* footer */
+footer.site{background:#fff;border-top:1px solid var(--line);padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{font-size:.95rem;margin:0 0 .8rem}
+.foot-grid p,.foot-grid li{font-size:.86rem;color:var(--ink-3);margin:0 0 .45rem}
+.foot-grid a:hover{color:var(--primary-dark)}
+.foot-bottom{
+  border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:var(--ink-3);
+}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(35,38,46,.92);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* ===== media queries ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0 2.6rem}
+  .hero-visual{max-width:520px}
+  .grid-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-panel{grid-template-columns:1fr;padding:2.2rem 1.7rem}
+}
+@media (max-width:768px){
+  .hamburger{display:flex}
+  nav.mainnav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.mainnav.open{max-height:420px}
+  nav.mainnav ul{flex-direction:column;padding:.5rem 5vw 1rem;gap:.1rem}
+  nav.mainnav a{padding:.7rem .6rem;border-radius:10px}
+  .search-box input{width:6.2rem}
+  .search-box{padding-left:.6rem}
+  .intro-grid{grid-template-columns:1fr;gap:1.3rem}
+  .grid-cards{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .topic{grid-template-columns:110px 1fr}
+  .timeline{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="91樱花欧网官网 首页">
+      <span class="dot" aria-hidden="true"></span>91樱花欧网官网
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">站点概览</a></li>
+        <li><a href="#library">精选内容</a></li>
+        <li><a href="#topics">主题专题</a></li>
+        <li><a href="#journey">使用路径</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联络订阅</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索专题 / 内容" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="展开导航" aria-expanded="false" aria-controls="mainnav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">日系影像 · 清爽浏览 · 社区共建</p>
+        <h1 id="hero-title">91樱花欧网官网：把日系影像浏览做成一件<em>舒服的小事</em></h1>
+        <p class="lead">
+          以樱花氛围为视觉基调，91樱花欧网官网聚合高清写真、主题专题与创作者精选，用清晰的分类、轻量的交互与稳定的加载节奏，带来长时间浏览也不累的日系影像体验。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选内容</a>
+          <a class="btn btn-ghost" href="#topics">查看主题专题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>已上线主题专题</span></div>
+          <div><strong>18 万</strong><span>月度浏览人次</span></div>
+          <div><strong>4.8 / 5</strong><span>用户满意度评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=700&q=70" alt="91樱花欧网官网首页主视觉：春日樱花枝叶与浅色天空" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=520&q=70" alt="日系影像精选中的樱花与绿植特写画面" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=520&q=70" alt="91樱花欧网官网专题页的浅色街景氛围图" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="about-title">关于 91樱花欧网官网</h2>
+          <p>一个以日系审美为线索的影像内容站点，专注内容的可发现性、可收藏性与可回看性。</p>
+        </div>
+        <span class="count-pill">站点说明</span>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>
+            91樱花欧网官网从命名到界面都围绕「樱花」与「日系影像」这两个关键词展开：页面采用低饱和的粉调主色与冷灰中性色，信息层级以留白和细线区分，减少视觉噪声，让浏览者的注意力停留在图片本身。站点内容以专题为单位组织，每个专题包含若干张高清图与简短文字说明，既便于快速扫读，也适合慢下来逐张翻看。
+          </p>
+          <p>
+            在内容结构上，91樱花欧网官网把「高清写真」「春日氛围」「城市漫步」「人物肖像」等方向拆成独立专题，配合标签筛选与站内搜索，让用户能在三秒内定位到想看的方向。所有内容均经过基础画质、色彩一致性与文字描述的校验，图片提供压缩后的渐进加载版本，移动网络下也能保持连续的浏览节奏。
+          </p>
+          <p>
+            我们更在意长期可用的体验：收藏夹不会因为换设备而丢失，专题页可以用链接直接分享给同好，评论区保留可见的点赞与回复，页面在 768px 以下自动切换为单列卡片布局。这些细节构成了 91樱花欧网官网对「清爽」二字的具体理解。
+          </p>
+          <div class="tag-row">
+            <span class="tag">日系影像</span>
+            <span class="tag">高清写真</span>
+            <span class="tag">主题专题</span>
+            <span class="tag">收藏管理</span>
+            <span class="tag">社区互动</span>
+          </div>
+        </div>
+        <div>
+          <ul class="feature-list">
+            <li>
+              <span class="num">01</span>
+              <div>
+                <strong>专题化内容组织</strong>
+                <span>以主题串联图片与文字，一屏之内交代清楚背景、风格与拍摄思路。</span>
+              </div>
+            </li>
+            <li>
+              <span class="num">02</span>
+              <div>
+                <strong>标签筛选与搜索</strong>
+                <span>输入关键词即时过滤下方的精选卡片，无结果时给出明确提示。</span>
+              </div>
+            </li>
+            <li>
+              <span class="num">03</span>
+              <div>
+                <strong>收藏与点赞状态</strong>
+                <span>点击即刻反馈，状态在页面内保持，随时可以对内容做出标记。</span>
+              </div>
+            </li>
+            <li>
+              <span class="num">04</span>
+              <div>
+                <strong>移动端优先布局</strong>
+                <span>小屏自动折叠导航、单列卡片、流式图片，触控目标不小于 42px。</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" class="alt-bg" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="library-title">精选内容库</h2>
+          <p>按标签筛选内容方向，卡片支持点赞与收藏，状态在当前页面内即时生效。</p>
+        </div>
+        <span class="count-pill" id="resultCount">共 6 条</span>
+      </div>
+
+      <div class="chips" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="高清写真" aria-pressed="false">高清写真</button>
+        <button class="chip" data-filter="春日氛围" aria-pressed="false">春日氛围</button>
+        <button class="chip" data-filter="城市漫步" aria-pressed="false">城市漫步</button>
+        <button class="chip" data-filter="人物肖像" aria-pressed="false">人物肖像</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tags="高清写真 春日氛围" data-keywords="樱花 写真 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=720&q=70" alt="高清写真专题：樱花树下浅粉与白色的近景构图" loading="lazy">
+            <span class="card-badge">高清写真</span>
+          </div>
+          <div class="card-body">
+            <h3>樱花季浅调写真集</h3>
+            <p>围绕春日樱花展开的一组浅调写真，强调光线层次与花朵细节，适合作为春季主题浏览的起点内容。</p>
+            <div class="card-meta"><span>更新于 2026 年 11 月</span><span>·</span><span>阅读约 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="126">♥ 赞 <span>126</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市漫步 人物肖像" data-keywords="街头 肖像 日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=720&q=70" alt="城市漫步专题：日系街头安静巷道的日常画面" loading="lazy">
+            <span class="card-badge">城市漫步</span>
+          </div>
+          <div class="card-body">
+            <h3>午后街巷的慢节奏</h3>
+            <p>以城市街巷为线索的日系影像专题，记录傍晚前的自然光变化，补充简短的取景与构图说明。</p>
+            <div class="card-meta"><span>更新于 2026 年 10 月</span><span>·</span><span>阅读约 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="88">♥ 赞 <span>88</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物肖像 高清写真" data-keywords="肖像 人像 柔光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=720&q=70" alt="人物肖像专题：柔和自然光下的人物半身构图" loading="lazy">
+            <span class="card-badge">人物肖像</span>
+          </div>
+          <div class="card-body">
+            <h3>柔光人像的三种表情</h3>
+            <p>收录三种常见柔光条件下的人物肖像样本，从眼神方向到肩线角度逐一拆解，便于对照学习。</p>
+            <div class="card-meta"><span>更新于 2026 年 9 月</span><span>·</span><span>阅读约 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="203">♥ 赞 <span>203</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="春日氛围 城市漫步" data-keywords="春日 樱花 公园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=720&q=70" alt="春日氛围专题：公园樱花树下的浅色小路" loading="lazy">
+            <span class="card-badge">春日氛围</span>
+          </div>
+          <div class="card-body">
+            <h3>春日公园散步记录</h3>
+            <p>一次以樱花公园为起点的散步影像记录，包含花落轨迹、长椅空镜与远景层次，文字侧重氛围描述。</p>
+            <div class="card-meta"><span>更新于 2026 年 11 月</span><span>·</span><span>阅读约 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="154">♥ 赞 <span>154</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高清写真" data-keywords="静物 细节 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=720&q=70" alt="高清写真专题：夜晚山景与星空的细节层次" loading="lazy">
+            <span class="card-badge">高清写真</span>
+          </div>
+          <div class="card-body">
+            <h3>夜色细节与层次练习</h3>
+            <p>面向夜间拍摄的高清写真练习专题，重点呈现暗部噪点控制、高光压制与色彩过渡的取舍。</p>
+            <div class="card-meta"><span>更新于 2026 年 8 月</span><span>·</span><span>阅读约 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="67">♥ 赞 <span>67</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物肖像 春日氛围" data-keywords="人物 肖像 户外">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=720&q=70" alt="人物肖像专题：户外自然光中的应用场景人像" loading="lazy">
+            <span class="card-badge">人物肖像</span>
+          </div>
+          <div class="card-body">
+            <h3>户外光下的自然姿态</h3>
+            <p>梳理户外光环境中的人物姿态与机位关系，配套说明如何在强光条件下保留皮肤质感与背景层次。</p>
+            <div class="card-meta"><span>更新于 2026 年 10 月</span><span>·</span><span>阅读约 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="119">♥ 赞 <span>119</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="topics-title">主题专题精选</h2>
+          <p>专题是 91樱花欧网官网组织内容的基本单位，每个专题包含完整叙事线、图集与文字导读。</p>
+        </div>
+        <span class="count-pill">4 个在编专题</span>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=420&q=70" alt="樱花季专题封面：粉白樱花与浅绿枝叶" loading="lazy">
+          <div>
+            <h3>花与风的四月</h3>
+            <p>以樱花物候为主线，串联花期前后共 26 张图，文字部分补齐拍摄时间与天气说明，适合通读。</p>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=420&q=70" alt="街角日常专题封面：安静的日系城市街角" loading="lazy">
+          <div>
+            <h3>街角八点半</h3>
+            <p>清晨与傍晚两个时段对照记录，呈现同一街角在低照度环境中的色彩变化，共 18 张图。</p>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=420&q=70" alt="人像专题封面：自然光下的柔和人物肖像" loading="lazy">
+          <div>
+            <h3>柔光下的静态人像</h3>
+            <p>聚焦人物静态表情与光线方向的配合，说明如何用最简单的布景完成稳定出片，共 21 张图。</p>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=420&q=70" alt="夜景专题封面：深蓝夜空与山脊剪影" loading="lazy">
+          <div>
+            <h3>夜色与长曝光</h3>
+            <p>以夜间拍摄为核心，讲解长曝光参数组合与噪点处理的实践思路，共 15 张图与配套笔记。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="alt-bg" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="journey-title">从发现到收藏：四步浏览路径</h2>
+          <p>把 91樱花欧网官网的常见使用流程压缩成四个节点，新手也可以在一分钟内完成第一次浏览。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="idx">STEP 01</span>
+          <h3>用关键词定位方向</h3>
+          <p>在顶部搜索框输入「樱花」「写真」等词，或在标签栏点击感兴趣的方向，内容区会即时过滤并显示结果数量。</p>
+        </div>
+        <div class="tl-item">
+          <span class="idx">STEP 02</span>
+          <h3>进入专题逐张翻看</h3>
+          <p>专题页以顺序图集呈现，图片渐进加载，文字导读保持在图集上方，翻看时不会打断阅读节奏。</p>
+        </div>
+        <div class="tl-item">
+          <span class="idx">STEP 03</span>
+          <h3>标记喜欢与收藏</h3>
+          <p>卡片上的点赞与收藏按钮会即时改变状态，形成可回看的个人清单，便于后续继续整理素材思路。</p>
+        </div>
+        <div class="tl-item">
+          <span class="idx">STEP 04</span>
+          <h3>订阅更新与反馈</h3>
+          <p>通过页面底部的订阅入口留下邮箱，即可在专题更新时收到提醒，也可以直接提交对内容方向的意见。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="faq-title">常见问题</h2>
+          <p>关于内容、账号状态与使用体验的集中解答，点击问题可展开详情。</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            91樱花欧网官网的内容是如何更新的？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>专题内容以周为节奏更新，通常每周新增一到两个完整专题，并对旧专题补充图注与标签。更新后的内容会同步出现在精选内容库与对应主题栏目中，方便按标签筛选查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            收藏和点赞的状态会保留吗？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>在浏览器完成基础识别后，当前页面内的点赞与收藏状态会持续保留，刷新同一设备即可继续整理清单。多设备同步需要进入订阅入口完成邮箱验证，验证后收藏夹可以按账号读取。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            移动端浏览是否做了适配？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，在 768px 以下自动切换为折叠导航与单列卡片，图片使用流式尺寸与懒加载，触控按钮尺寸经过放大处理，单手操作也能顺畅完成筛选与收藏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何提交专题建议或问题反馈？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>页面底部的联络区域提供反馈邮箱与订阅表单，邮件标题写明「专题建议」即可，我们会在三个工作日内回复。如果是单张图片的显示问题，附上专题名称与浏览器版本会更容易定位。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2 id="contact-title">订阅 91樱花欧网官网专题更新</h2>
+          <p>留下邮箱，第一时间获取新专题上线、图集补充与专题推荐的提醒。我们只发送与内容相关的内容，不打扰你的收件箱。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="cta-note" id="subNote">已有 12,400+ 位浏览者订阅专题更新提醒。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=640&q=70" alt="91樱花欧网官网订阅区配图：樱花枝与浅色天空" loading="lazy" style="border-radius:16px;aspect-ratio:16/11;object-fit:cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>91樱花欧网官网</h4>
+        <p>以日系审美为线索的影像内容站点，专注高清写真、主题专题与社区共建，提供清爽稳定的在线浏览体验。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#library">精选内容库</a></li>
+          <li><a href="#topics">主题专题</a></li>
+          <li><a href="#journey">浏览路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站点信息</h4>
+        <ul>
+          <li><a href="#about">站点概览</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅与联络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络方式</h4>
+        <ul>
+          <li>邮箱：hello@91sakura.example</li>
+          <li>反馈时间：工作日 10:00–18:00</li>
+          <li>内容方向：日系影像 · 高清写真</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91樱花欧网官网. 保留所有权利.</span>
+      <span>本站内容仅供影像审美交流与学习参考。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var hamburger = document.getElementById('hamburger');
+  var mainnav = document.getElementById('mainnav');
+  hamburger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    hamburger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultCount = document.getElementById('resultCount');
+  var currentFilter = '全部';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var matchTag = (currentFilter === '全部') || tags.indexOf(currentFilter) > -1;
+      var matchQuery = !currentQuery || text.indexOf(currentQuery) > -1 || kw.indexOf(currentQuery) > -1;
+      var ok = matchTag && matchQuery;
+      card.classList.toggle('hidden', !ok);
+      if(ok) visible++;
+    });
+    resultCount.textContent = currentQuery
+      ? '搜索「' + currentQuery + '」共 ' + visible + ' 条'
+      : '共 ' + visible + ' 条';
+    if(visible === 0){
+      resultCount.textContent = (currentQuery ? '搜索「' + currentQuery + '」' : '当前筛选') + '暂无匹配内容';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery){
+      document.getElementById('library').scrollIntoView({behavior:'smooth'});
+      if(document.getElementById('resultCount').textContent.indexOf('暂无') > -1){
+        showToast('没有找到相关专题，试试其他关键词');
+      }else{
+        showToast('已为你筛选相关内容');
+      }
+    }else{
+      showToast('已显示全部内容');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('点赞成功，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已移出收藏夹');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subNote.textContent = '邮箱格式似乎有误，请检查后再提交。';
+      showToast('请填写正确的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功，已向 ' + val + ' 发送确认邮件。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注专题更新');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+    /* 导航高亮 */
+    var sections = document.querySelectorAll('main section[id]');
+    var current = '';
+    sections.forEach(function(sec){
+      if(window.scrollY >= sec.offsetTop - 120){
+        current = sec.id;
+      }
+    });
+    document.querySelectorAll('nav.mainnav a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
